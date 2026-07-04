@@ -1,10 +1,39 @@
 # Jabberwocky-toolhead---Mellow-flySht36V3-V3max-remap
 Translates the Nitehawk-36 can board to the mellow SHT-36 can board.
 
+Wiring pin mapping cheat sheet
 
 ```
+#pin mapping ref
+#####################################################################
+# HEATER SYSTEM
+# GPIO23 - Hotend heater
+# GPIO27 - Thermistor
+#####################################################################
+
+#####################################################################
+# FANS
+# GPIO21 - Hotend fan
+# GPIO13 - Part cooling
+#####################################################################
+
+#####################################################################
+# SENSORS
+# GPIO22 - X endstop
+# GPIO16 - Bottom filament sensor
+# GPIO20 - Top filament sensor
+#####################################################################
+
+#####################################################################
+#LEDS
+# GPIO26 - RGBLED
+#####################################################################
+```
+
+
 Jabberwocky toolhead Mellow fly SHTV3/V3 MAX
 
+```
 #####################################################################
 #      Mellow board pin mapping
 #####################################################################
@@ -134,3 +163,5 @@ hz_per_sec: 1
 
 
 ```
+
+As of now I am waiting on a new x carriage for my setup so if you are using the included eddy probe with the mellow can I would recomend using the standard carto/beacon probe and on the slicer scale it only in the z axis to 109% it gets the probe into the sweet spot that mellow recomends. Happy printing!
